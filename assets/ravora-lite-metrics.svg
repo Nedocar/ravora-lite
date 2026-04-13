@@ -1,0 +1,34 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="96" y1="84" x2="1102" y2="636" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAF4EA"/>
+      <stop offset="1" stop-color="#EEF7F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="36" fill="url(#bg)"/>
+  <rect x="62" y="62" width="1076" height="596" rx="28" fill="#FFF9F1" stroke="#E8DED0"/>
+
+  <rect x="96" y="104" width="480" height="232" rx="28" fill="#FFFFFF" stroke="#E5DBCE"/>
+  <text x="140" y="185" fill="#161C23" font-family="Segoe UI, Arial, sans-serif" font-size="86" font-weight="700">41</text>
+  <text x="140" y="240" fill="#245764" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">VOICE IDS</text>
+  <text x="140" y="296" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">Smaller catalog without Japanese</text>
+  <text x="140" y="328" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">and Mandarin Chinese extras.</text>
+
+  <rect x="624" y="104" width="480" height="232" rx="28" fill="#FFFFFF" stroke="#E5DBCE"/>
+  <text x="668" y="185" fill="#161C23" font-family="Segoe UI, Arial, sans-serif" font-size="86" font-weight="700">7</text>
+  <text x="668" y="240" fill="#245764" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">FAMILIES</text>
+  <text x="668" y="296" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">English, Romance, Hindi, and</text>
+  <text x="668" y="328" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">Brazilian Portuguese groups.</text>
+
+  <rect x="96" y="384" width="480" height="232" rx="28" fill="#FFFFFF" stroke="#E5DBCE"/>
+  <text x="140" y="468" fill="#161C23" font-family="Georgia, Times New Roman, serif" font-size="64" font-weight="700">Local</text>
+  <text x="140" y="516" fill="#245764" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">INFERENCE</text>
+  <text x="140" y="567" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">Runs on your machine without</text>
+  <text x="140" y="599" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">a hosted API.</text>
+
+  <rect x="624" y="384" width="480" height="232" rx="28" fill="#FFFFFF" stroke="#E5DBCE"/>
+  <text x="668" y="468" fill="#161C23" font-family="Georgia, Times New Roman, serif" font-size="64" font-weight="700">WAV</text>
+  <text x="668" y="516" fill="#245764" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">EXPORTS</text>
+  <text x="668" y="567" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">Audio preview plus metadata</text>
+  <text x="668" y="599" fill="#4A5A63" font-family="Segoe UI, Arial, sans-serif" font-size="24">download in one pass.</text>
+</svg>
